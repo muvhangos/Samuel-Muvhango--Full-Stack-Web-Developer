@@ -27,3 +27,5 @@ muvhangos@gmail.com
 - BookEasy: https://bookeasy-nine.vercel.app/
 - Mini Weather: https://mini-weather-app-1.onrender.com/
 - Simple Service Booking: https://simple-service-booking.onrender.com/
+-https://jozilive.vercel.app
+- https://jozilive.vercel.app/admin
