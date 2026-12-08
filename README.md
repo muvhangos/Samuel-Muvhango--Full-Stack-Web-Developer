@@ -18,13 +18,39 @@ Python is my primary programming language.
 
 ### 1. Jozilive - Local Discovery Platform
 
-A platform designed to connect people with local opportunities, accommodation, events, transport routes and businesses.
+A location-focused platform connecting people with local opportunities, accommodation, events, transport routes and businesses.
 
+**Live links:**
 - Live Application: https://jozilive.vercel.app/
 - Admin Dashboard: https://jozilive.vercel.app/admin
 - Backend API: https://jozilive-backend.onrender.com/
-- GitHub: https://github.com/muvhangos/jozilive
+- GitHub Repository: https://github.com/muvhangos/jozilive
 
+**Application screenshots**
+
+<p align="center">
+  <a href="https://jozilive.vercel.app/">
+    <img src="images/projects/jozilive-home.png" alt="Jozilive homepage" width="850">
+  </a>
+</p>
+
+<p align="center"><strong>Jozilive Homepage</strong></p>
+
+<p align="center">
+  <a href="https://jozilive.vercel.app/">
+    <img src="images/projects/jozilive-listings.png" alt="Jozilive advert listings" width="850">
+  </a>
+</p>
+
+<p align="center"><strong>Advert Listings</strong></p>
+
+<p align="center">
+  <a href="https://jozilive.vercel.app/">
+    <img src="images/projects/jozilive-discover-near-me.png" alt="Jozilive Discover Near Me" width="850">
+  </a>
+</p>
+
+<p align="center"><strong>Discover Near Me</strong></p>
 ### 2. Mini Task Management API - Version 8
 
 A Python FastAPI application featuring PostgreSQL, JWT authentication, secure password hashing and task management.
