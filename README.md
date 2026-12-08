@@ -1,31 +1,80 @@
-# Samuel Muvhango — Final Portfolio
+# Samuel Muvhango - Python Backend & Full Stack Web Developer
 
-## Files
-- `index.html` — complete recruiter-focused portfolio
-- `images/profile.jpg` — profile photograph
+**Python Backend Developer | Full Stack Web Developer | IT Systems Engineer**
 
-## GitHub Pages
-Repository:
-https://github.com/muvhangos/Samuel-Muvhango--Full-Stack-Web-Developer
+Johannesburg, South Africa
+Open to Hybrid, Remote & On-site Opportunities
 
-Expected GitHub Pages URL:
-https://muvhangos.github.io/Samuel-Muvhango--Full-Stack-Web-Developer/
+I build practical web applications, backend services, REST APIs and AI-powered solutions using Python and modern web technologies.
 
-## Important
-Keep the `images` folder beside `index.html`. The portfolio references:
-`images/profile.jpg`
+Python is my primary programming language.
 
-The contact form uses FormSubmit and the email address:
-muvhangos@gmail.com
+## Portfolio
 
-## Main links included
-- GitHub: https://github.com/muvhangos
-- LinkedIn: https://www.linkedin.com/in/samuel-muvhango-78821a112
-- Email: muvhangos@gmail.com
-- Phone: +27 72 495 5002
-- WhatsApp: https://wa.me/27724955002
-- BookEasy: https://bookeasy-nine.vercel.app/
-- Mini Weather: https://mini-weather-app-1.onrender.com/
-- Simple Service Booking: https://simple-service-booking.onrender.com/
--https://jozilive.vercel.app
-- https://jozilive.vercel.app/admin
+- **Live Portfolio:** https://muvhangos.github.io/Samuel-Muvhango--Full-Stack-Web-Developer/
+- **GitHub Repository:** https://github.com/muvhangos/Samuel-Muvhango--Full-Stack-Web-Developer
+
+## Featured Projects
+
+### 1. Jozilive - Local Discovery Platform
+
+A platform designed to connect people with local opportunities, accommodation, events, transport routes and businesses.
+
+- Live Application: https://jozilive.vercel.app/
+- Admin Dashboard: https://jozilive.vercel.app/admin
+- Backend API: https://jozilive-backend.onrender.com/
+- GitHub: https://github.com/muvhangos/jozilive
+
+### 2. Mini Task Management API - Version 8
+
+A Python FastAPI application featuring PostgreSQL, JWT authentication, secure password hashing and task management.
+
+- Live API: https://mini-task-management-api-version-7-0-0.onrender.com/
+- Interactive API Documentation: https://mini-task-management-api-version-7-0-0.onrender.com/docs
+- GitHub: https://github.com/muvhangos/Mini-Task-Management-API-Version-7.0.0
+
+### 3. Jokeroo - Social Platform
+
+A web-based social platform project focused on interactive user experiences and social features.
+
+- Live Application: https://muvhangos.github.io/Jokeroo.app/
+- GitHub: https://github.com/muvhangos/Jokeroo.app
+
+## Additional Projects
+
+- **BookEasy:** https://bookeasy-nine.vercel.app/
+- **Mini Weather App:** https://mini-weather-app-1.onrender.com/
+- **Simple Service Booking:** https://simple-service-booking.onrender.com/
+
+## Technical Skills
+
+- **Backend Development:** Python, FastAPI, Django, Flask, Node.js, Express
+- **Frontend Development:** JavaScript, React, HTML5, CSS3
+- **Databases:** PostgreSQL, MongoDB, SQLite, SQLAlchemy
+- **API Development:** REST APIs, CRUD, JWT, Swagger, OpenAPI
+- **AI Integration:** OpenAI API, ChatGPT integrations
+- **Cloud & Deployment:** AWS, Microsoft Azure, Render, Vercel
+- **Development Tools:** Git, GitHub, GitHub Actions, VS Code
+- **IT Systems:** Windows, Linux, Windows Server, Active Directory, Networking
+
+## Education & Professional Development
+
+- BSc Information Technology - Richfield (Second Year)
+- Full Stack Web Developer - Code College
+- Microsoft Azure Fundamentals (AZ-900)
+- Microsoft Azure AI Fundamentals (AI-900)
+- Fortinet NSE 1-3
+- AWS Essentials and Solutions Architect training
+
+## Professional Links
+
+- **GitHub:** https://github.com/muvhangos
+- **LinkedIn:** https://www.linkedin.com/in/samuel-muvhango-78821a112
+- **Credly:** https://www.credly.com/users/samuel-muvhango
+- **Email:** muvhangos@gmail.com
+- **Phone:** +27 72 495 5002
+- **WhatsApp:** https://wa.me/27724955002
+
+---
+
+*Building practical applications with Python, modern web technologies, cloud services and AI integration.*
