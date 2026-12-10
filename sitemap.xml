@@ -1,9 +1,10 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://muvhangos.github.io/Samuel-Muvhango--Full-Stack-Web-Developer/</loc>
+    <loc>https://samuel-muvhango.netlify.app/</loc>
   </url>
   <url>
-    <loc>https://muvhangos.github.io/Samuel-Muvhango--Full-Stack-Web-Developer/certifications.html</loc>
+    <loc>https://samuel-muvhango.netlify.app/certifications.html</loc>
   </url>
 </urlset>
