@@ -25,6 +25,7 @@ A location-focused platform connecting people with local opportunities, accommod
 - Admin Dashboard: https://jozilive.vercel.app/admin
 - Backend API: https://jozilive-backend.onrender.com/
 - GitHub Repository: https://github.com/muvhangos/jozilive
+- Website: https://samuel-muvhango.netlify.app/
 
 **Application screenshots**
 
