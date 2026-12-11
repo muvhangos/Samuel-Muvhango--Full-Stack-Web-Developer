@@ -11,7 +11,7 @@ Python is my primary programming language.
 
 ## Portfolio
 
-- **Live Portfolio:** https://muvhangos.github.io/Samuel-Muvhango--Full-Stack-Web-Developer/
+- **Live Portfolio:** https://samuel-muvhango.netlify.app/
 - **GitHub Repository:** https://github.com/muvhangos/Samuel-Muvhango--Full-Stack-Web-Developer
 
 ## Featured Projects
@@ -53,10 +53,12 @@ A location-focused platform connecting people with local opportunities, accommod
 <p align="center"><strong>Discover Near Me</strong></p>
 ### 2. Mini Task Management API - Version 8
 
-A Python FastAPI application featuring PostgreSQL, JWT authentication, secure password hashing and task management.
+A Python REST API built with FastAPI, PostgreSQL and SQLAlchemy. It includes JWT authentication, Argon2 password hashing, protected task endpoints and database integration.
 
 - Live API: https://mini-task-management-api-version-7-0-0.onrender.com/
 - Interactive API Documentation: https://mini-task-management-api-version-7-0-0.onrender.com/docs
+- Testing: 24 passing automated pytest tests
+- CI: GitHub Actions workflow
 - GitHub: https://github.com/muvhangos/Mini-Task-Management-API-Version-7.0.0
 
 ### 3. Jokeroo - Social Platform
