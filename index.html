@@ -191,6 +191,9 @@
     form{display:grid;gap:12px}input,textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line);
       background:rgba(3,10,22,.72);color:white;font:inherit;outline:none}input:focus,textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(77,227,255,.08)}
     textarea{min-height:150px;resize:vertical}
+    .form-status{display:none;padding:13px 15px;border-radius:12px;font-weight:600;font-size:.92rem}
+    .form-status.success{display:block;color:#bff6df;background:rgba(53,227,154,.09);border:1px solid rgba(53,227,154,.35);box-shadow:0 0 18px rgba(53,227,154,.08)}
+    .form-status.error{display:block;color:#ffd0d0;background:rgba(255,75,75,.08);border:1px solid rgba(255,100,100,.35)}
     button{font:inherit;cursor:pointer}
     .availability{margin-top:20px;padding:13px 15px;border:1px solid rgba(53,227,154,.25);border-radius:13px;background:rgba(53,227,154,.05);color:#bff6df}
     footer{text-align:center;padding:35px 15px;border-top:1px solid var(--line);color:var(--muted)}
@@ -519,17 +522,17 @@
 
           <div class="glass contact-card reveal">
             <h3>Send an Opportunity</h3>
-            <form action="https://formsubmit.co/36063a4ebe6f91acad57e878fc2aff73" method="POST">
+            <form id="contactForm" action="https://formsubmit.co/ajax/36063a4ebe6f91acad57e878fc2aff73" method="POST">
               <input type="hidden" name="_subject" value="Portfolio Opportunity — Samuel Muvhango">
               <input type="hidden" name="_captcha" value="false">
               <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
               <input type="hidden" name="_template" value="table">
-              <input type="hidden" name="_next" value="https://samuel-muvhango.netlify.app/#contact">
               <input type="text" name="name" placeholder="Your Name / Company" required>
               <input type="email" name="email" placeholder="Your Email" required>
               <input type="text" name="role" placeholder="Role / Project">
               <textarea name="message" placeholder="Tell me about the opportunity..." required></textarea>
-              <button class="btn primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+              <button class="btn primary" id="sendMessageButton" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+              <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
             </form>
           </div>
         </div>
@@ -549,6 +552,51 @@
   </footer>
 
   <script>
+    const contactForm = document.getElementById("contactForm");
+    const formStatus = document.getElementById("formStatus");
+    const sendMessageButton = document.getElementById("sendMessageButton");
+
+    if (contactForm) {
+      contactForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        formStatus.className = "form-status";
+        formStatus.textContent = "";
+
+        if (!contactForm.reportValidity()) return;
+
+        const originalButtonContent = sendMessageButton.innerHTML;
+        sendMessageButton.disabled = true;
+        sendMessageButton.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+
+        try {
+          const formData = Object.fromEntries(new FormData(contactForm).entries());
+          const response = await fetch(contactForm.action, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "Accept": "application/json"
+            },
+            body: JSON.stringify(formData)
+          });
+          const result = await response.json();
+
+          if (!response.ok || result.success !== "true") {
+            throw new Error(result.message || "Your message could not be sent. Please try again.");
+          }
+
+          formStatus.className = "form-status success";
+          formStatus.textContent = "Message sent successfully! Thank you for contacting me. I'll get back to you soon.";
+          contactForm.reset();
+        } catch (error) {
+          formStatus.className = "form-status error";
+          formStatus.textContent = error.message || "Sorry, something went wrong. Please try again or email me directly.";
+        } finally {
+          sendMessageButton.disabled = false;
+          sendMessageButton.innerHTML = originalButtonContent;
+        }
+      });
+    }
+
     const progress = document.getElementById("progress");
     window.addEventListener("scroll", () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
