@@ -522,7 +522,7 @@
 
           <div class="glass contact-card reveal">
             <h3>Send an Opportunity</h3>
-            <form id="contactForm" action="https://formsubmit.co/ajax/36063a4ebe6f91acad57e878fc2aff73" method="POST">
+            <form id="contactForm" action="https://formsubmit.co/ajax/muvhangos@gmail.com" method="POST">
               <input type="hidden" name="_subject" value="Portfolio Opportunity — Samuel Muvhango">
               <input type="hidden" name="_captcha" value="false">
               <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
@@ -569,19 +569,23 @@
         sendMessageButton.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
 
         try {
-          const formData = Object.fromEntries(new FormData(contactForm).entries());
+          const formData = new FormData(contactForm);
           const response = await fetch(contactForm.action, {
             method: "POST",
-            headers: {
-              "Content-Type": "application/json",
-              "Accept": "application/json"
-            },
-            body: JSON.stringify(formData)
+            headers: { "Accept": "application/json" },
+            body: formData
           });
-          const result = await response.json();
+
+          const responseText = await response.text();
+          let result = {};
+          try {
+            result = responseText ? JSON.parse(responseText) : {};
+          } catch {
+            throw new Error("The email service returned an unreadable response. Please try again or email me directly.");
+          }
 
           if (!response.ok || result.success !== "true") {
-            throw new Error(result.message || "Your message could not be sent. Please try again.");
+            throw new Error(result.message || "The email service could not accept your message. Please try again or email me directly.");
           }
 
           formStatus.className = "form-status success";
